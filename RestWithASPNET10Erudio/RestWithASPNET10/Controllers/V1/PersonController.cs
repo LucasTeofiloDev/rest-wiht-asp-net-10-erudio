@@ -4,6 +4,7 @@ using RestWithASPNET10.Data.DTO.V1;
 namespace RestWithASPNET10.Controllers.V1
 {
     [Route("api/[controller]/v1")]
+    [Route("api/[controller]")]
     [ApiController]
     public class PersonController : ControllerBase
     {
