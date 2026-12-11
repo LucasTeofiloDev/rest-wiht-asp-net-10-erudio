@@ -12,7 +12,8 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.AddSerilog();
 
-builder.Services.AddControllers();
+builder.Services.AddControllers().AddContentNegotiation();
+
 
 builder.Services.AddDatabaseConfiguration(builder.Configuration);
 builder.Services.AddEvolveConfiguration(builder.Configuration, builder.Environment);

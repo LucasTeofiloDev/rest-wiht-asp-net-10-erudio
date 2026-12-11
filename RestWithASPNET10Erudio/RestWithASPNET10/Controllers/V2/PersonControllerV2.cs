@@ -32,7 +32,13 @@ namespace RestWithASPNET10.Controllers.V2
             }
             Response.Headers["X-API-Deprecated"] = "true";
             Response.Headers["X-API-Deprecated-Date"] = "2026-12-31";
+
+            //createdPerson.LastName = null;
+            createdPerson.Age = 20;
+            
             return Ok(createdPerson);
         }
+
+
     }
 }
